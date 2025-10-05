@@ -1,0 +1,512 @@
+Apache Maven 3.9.11 (3e54c93a704957b63ee3494413a2b544fd3d825b)
+Maven home: C:\Users\HP\.m2\wrapper\dists\apache-maven-3.9.11\d6d3cbd4012d4c1d840e93277aca316c
+Java version: 17.0.12, vendor: Oracle Corporation, runtime: C:\Program Files\Java\jdk-17.0.12
+Default locale: en_IN, platform encoding: Cp1252
+OS name: "windows 11", version: "10.0", arch: "amd64", family: "windows"
+[DEBUG] Created new class realm maven.api
+[DEBUG] Importing foreign packages into class realm maven.api
+[DEBUG]   Imported: javax.annotation.* < plexus.core
+[DEBUG]   Imported: javax.annotation.security.* < plexus.core
+[DEBUG]   Imported: javax.inject.* < plexus.core
+[DEBUG]   Imported: org.apache.maven.* < plexus.core
+[DEBUG]   Imported: org.apache.maven.artifact < plexus.core
+[DEBUG]   Imported: org.apache.maven.classrealm < plexus.core
+[DEBUG]   Imported: org.apache.maven.cli < plexus.core
+[DEBUG]   Imported: org.apache.maven.configuration < plexus.core
+[DEBUG]   Imported: org.apache.maven.exception < plexus.core
+[DEBUG]   Imported: org.apache.maven.execution < plexus.core
+[DEBUG]   Imported: org.apache.maven.execution.scope < plexus.core
+[DEBUG]   Imported: org.apache.maven.graph < plexus.core
+[DEBUG]   Imported: org.apache.maven.lifecycle < plexus.core
+[DEBUG]   Imported: org.apache.maven.model < plexus.core
+[DEBUG]   Imported: org.apache.maven.monitor < plexus.core
+[DEBUG]   Imported: org.apache.maven.plugin < plexus.core
+[DEBUG]   Imported: org.apache.maven.profiles < plexus.core
+[DEBUG]   Imported: org.apache.maven.project < plexus.core
+[DEBUG]   Imported: org.apache.maven.reporting < plexus.core
+[DEBUG]   Imported: org.apache.maven.repository < plexus.core
+[DEBUG]   Imported: org.apache.maven.rtinfo < plexus.core
+[DEBUG]   Imported: org.apache.maven.settings < plexus.core
+[DEBUG]   Imported: org.apache.maven.toolchain < plexus.core
+[DEBUG]   Imported: org.apache.maven.usability < plexus.core
+[DEBUG]   Imported: org.apache.maven.wagon.* < plexus.core
+[DEBUG]   Imported: org.apache.maven.wagon.authentication < plexus.core
+[DEBUG]   Imported: org.apache.maven.wagon.authorization < plexus.core
+[DEBUG]   Imported: org.apache.maven.wagon.events < plexus.core
+[DEBUG]   Imported: org.apache.maven.wagon.observers < plexus.core
+[DEBUG]   Imported: org.apache.maven.wagon.proxy < plexus.core
+[DEBUG]   Imported: org.apache.maven.wagon.repository < plexus.core
+[DEBUG]   Imported: org.apache.maven.wagon.resource < plexus.core
+[DEBUG]   Imported: org.codehaus.classworlds < plexus.core
+[DEBUG]   Imported: org.codehaus.plexus.* < plexus.core
+[DEBUG]   Imported: org.codehaus.plexus.classworlds < plexus.core
+[DEBUG]   Imported: org.codehaus.plexus.component < plexus.core
+[DEBUG]   Imported: org.codehaus.plexus.configuration < plexus.core
+[DEBUG]   Imported: org.codehaus.plexus.container < plexus.core
+[DEBUG]   Imported: org.codehaus.plexus.context < plexus.core
+[DEBUG]   Imported: org.codehaus.plexus.lifecycle < plexus.core
+[DEBUG]   Imported: org.codehaus.plexus.logging < plexus.core
+[DEBUG]   Imported: org.codehaus.plexus.personality < plexus.core
+[DEBUG]   Imported: org.codehaus.plexus.util.xml.Xpp3Dom < plexus.core
+[DEBUG]   Imported: org.codehaus.plexus.util.xml.pull.XmlPullParser < plexus.core
+[DEBUG]   Imported: org.codehaus.plexus.util.xml.pull.XmlPullParserException < plexus.core
+[DEBUG]   Imported: org.codehaus.plexus.util.xml.pull.XmlSerializer < plexus.core
+[DEBUG]   Imported: org.eclipse.aether.* < plexus.core
+[DEBUG]   Imported: org.eclipse.aether.artifact < plexus.core
+[DEBUG]   Imported: org.eclipse.aether.collection < plexus.core
+[DEBUG]   Imported: org.eclipse.aether.deployment < plexus.core
+[DEBUG]   Imported: org.eclipse.aether.graph < plexus.core
+[DEBUG]   Imported: org.eclipse.aether.impl < plexus.core
+[DEBUG]   Imported: org.eclipse.aether.installation < plexus.core
+[DEBUG]   Imported: org.eclipse.aether.internal.impl < plexus.core
+[DEBUG]   Imported: org.eclipse.aether.metadata < plexus.core
+[DEBUG]   Imported: org.eclipse.aether.repository < plexus.core
+[DEBUG]   Imported: org.eclipse.aether.resolution < plexus.core
+[DEBUG]   Imported: org.eclipse.aether.spi < plexus.core
+[DEBUG]   Imported: org.eclipse.aether.transfer < plexus.core
+[DEBUG]   Imported: org.eclipse.aether.util < plexus.core
+[DEBUG]   Imported: org.eclipse.aether.version < plexus.core
+[DEBUG]   Imported: org.fusesource.jansi.* < plexus.core
+[DEBUG]   Imported: org.slf4j.* < plexus.core
+[DEBUG]   Imported: org.slf4j.event.* < plexus.core
+[DEBUG]   Imported: org.slf4j.helpers.* < plexus.core
+[DEBUG]   Imported: org.slf4j.spi.* < plexus.core
+[DEBUG] Populating class realm maven.api
+[DEBUG] Created adapter factory; available factories [file-lock, rwlock-local, semaphore-local, noop]; available name mappers [discriminating, file-gav, file-hgav, file-static, gav, static]
+[INFO] Error stacktraces are turned on.
+[DEBUG] Message scheme: color
+[DEBUG] Message styles: debug info warning error success failure strong mojo project
+[DEBUG] Reading global settings from C:\Users\HP\.m2\wrapper\dists\apache-maven-3.9.11\d6d3cbd4012d4c1d840e93277aca316c\conf\settings.xml
+[DEBUG] Reading user settings from C:\Users\HP\.m2\settings.xml
+[DEBUG] Reading global toolchains from C:\Users\HP\.m2\wrapper\dists\apache-maven-3.9.11\d6d3cbd4012d4c1d840e93277aca316c\conf\toolchains.xml
+[DEBUG] Reading user toolchains from C:\Users\HP\.m2\toolchains.xml
+[DEBUG] Using local repository at C:\Users\HP\.m2\repository
+[DEBUG] Using manager EnhancedLocalRepositoryManager with priority 10.0 for C:\Users\HP\.m2\repository
+[INFO] Scanning for projects...
+[DEBUG] Creating adapter using nameMapper 'gav' and factory 'rwlock-local'
+[DEBUG] Extension realms for project com.skillsync:skillsync:jar:0.0.1-SNAPSHOT: (none)
+[DEBUG] Looking up lifecycle mappings for packaging jar from ClassRealm[plexus.core, parent: null]
+[DEBUG] Extension realms for project org.springframework.boot:spring-boot-starter-parent:pom:3.5.4: (none)
+[DEBUG] Looking up lifecycle mappings for packaging pom from ClassRealm[plexus.core, parent: null]
+[DEBUG] Extension realms for project org.springframework.boot:spring-boot-dependencies:pom:3.5.4: (none)
+[DEBUG] Looking up lifecycle mappings for packaging pom from ClassRealm[plexus.core, parent: null]
+[WARNING] 
+[WARNING] Some problems were encountered while building the effective model for com.skillsync:skillsync:jar:0.0.1-SNAPSHOT
+[WARNING] 'dependencies.dependency.(groupId:artifactId:type:classifier)' must be unique: org.springframework.boot:spring-boot-starter-data-jpa:jar -> duplicate declaration of version (?) @ line 133, column 15
+[WARNING] 'dependencies.dependency.(groupId:artifactId:type:classifier)' must be unique: org.postgresql:postgresql:jar -> duplicate declaration of version (?) @ line 139, column 15
+[WARNING] 
+[WARNING] It is highly recommended to fix these problems because they threaten the stability of your build.
+[WARNING] 
+[WARNING] For this reason, future Maven versions might no longer support building such malformed projects.
+[WARNING] 
+[DEBUG] Resolving plugin prefix flyway from [org.apache.maven.plugins, org.codehaus.mojo]
+[DEBUG] Resolved plugin prefix flyway to org.flywaydb:flyway-maven-plugin from POM com.skillsync:skillsync:jar:0.0.1-SNAPSHOT
+[DEBUG] === REACTOR BUILD PLAN ================================================
+[DEBUG] Project: com.skillsync:skillsync:jar:0.0.1-SNAPSHOT
+[DEBUG] Tasks:   [flyway:migrate]
+[DEBUG] Style:   Regular
+[DEBUG] =======================================================================
+[INFO] 
+[INFO] ----------------------< com.skillsync:skillsync >-----------------------
+[INFO] Building skillsync 0.0.1-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[DEBUG] Resolving plugin prefix flyway from [org.apache.maven.plugins, org.codehaus.mojo]
+[DEBUG] Resolved plugin prefix flyway to org.flywaydb:flyway-maven-plugin from POM com.skillsync:skillsync:jar:0.0.1-SNAPSHOT
+[DEBUG] Lifecycle clean -> [pre-clean, clean, post-clean]
+[DEBUG] Lifecycle default -> [validate, initialize, generate-sources, process-sources, generate-resources, process-resources, compile, process-classes, generate-test-sources, process-test-sources, generate-test-resources, process-test-resources, test-compile, process-test-classes, test, prepare-package, package, pre-integration-test, integration-test, post-integration-test, verify, install, deploy]
+[DEBUG] Lifecycle site -> [pre-site, site, post-site, site-deploy]
+[DEBUG] === PROJECT BUILD PLAN ================================================
+[DEBUG] Project:       com.skillsync:skillsync:0.0.1-SNAPSHOT
+[DEBUG] Dependencies (collect): []
+[DEBUG] Dependencies (resolve): [test]
+[DEBUG] Repositories (dependencies): [central (https://repo1.maven.org/maven2/, default, releases+snapshots)]
+[DEBUG] Repositories (plugins)     : [central (https://repo.maven.apache.org/maven2, default, releases)]
+[DEBUG] -----------------------------------------------------------------------
+[DEBUG] Goal:          org.flywaydb:flyway-maven-plugin:10.11.0:migrate (default-cli)
+[DEBUG] Style:         Regular
+[DEBUG] Configuration: <?xml version="1.0" encoding="UTF-8"?>
+<configuration>
+  <baselineDescription>${flyway.baselineDescription}</baselineDescription>
+  <baselineOnMigrate>${flyway.baselineOnMigrate}</baselineOnMigrate>
+  <baselineVersion>${flyway.baselineVersion}</baselineVersion>
+  <batch>${flyway.batch}</batch>
+  <cleanDisabled>${flyway.cleanDisabled}</cleanDisabled>
+  <cleanOnValidationError>${flyway.cleanOnValidationError}</cleanOnValidationError>
+  <configFileEncoding>${flyway.configFileEncoding}</configFileEncoding>
+  <configFiles>${flyway.configFiles}</configFiles>
+  <connectRetries>${flyway.connectRetries}</connectRetries>
+  <connectRetriesInterval>${flyway.connectRetriesInterval}</connectRetriesInterval>
+  <createSchemas>${flyway.createSchemas}</createSchemas>
+  <driver>${flyway.driver}</driver>
+  <dryRunOutput>${flyway.dryRunOutput}</dryRunOutput>
+  <encoding>${flyway.encoding}</encoding>
+  <failOnMissingLocations>${flyway.failOnMissingLocations}</failOnMissingLocations>
+  <group>${flyway.group}</group>
+  <initSql>${flyway.initSql}</initSql>
+  <installedBy>${flyway.installedBy}</installedBy>
+  <kerberosConfigFile>${flyway.kerberosConfigFile}</kerberosConfigFile>
+  <lockRetryCount>${flyway.lockRetryCount}</lockRetryCount>
+  <mavenProject default-value="${project}"/>
+  <mixed>${flyway.mixed}</mixed>
+  <outOfOrder>${flyway.outOfOrder}</outOfOrder>
+  <outputQueryResults>${flyway.outputQueryResults}</outputQueryResults>
+  <password>${flyway.password}</password>
+  <placeholderPrefix>${flyway.placeholderPrefix}</placeholderPrefix>
+  <placeholderReplacement>${flyway.placeholderReplacement}</placeholderReplacement>
+  <placeholderSeparator>${flyway.placeholderSeparator}</placeholderSeparator>
+  <placeholderSuffix>${flyway.placeholderSuffix}</placeholderSuffix>
+  <repeatableSqlMigrationPrefix>${flyway.repeatableSqlMigrationPrefix}</repeatableSqlMigrationPrefix>
+  <scriptPlaceholderPrefix>${flyway.scriptPlaceholderPrefix}</scriptPlaceholderPrefix>
+  <scriptPlaceholderSuffix>${flyway.scriptPlaceholderSuffix}</scriptPlaceholderSuffix>
+  <serverId>${flyway.serverId}</serverId>
+  <settings default-value="${settings}"/>
+  <skip>${flyway.skip}</skip>
+  <skipDefaultCallbacks>${flyway.skipDefaultCallbacks}</skipDefaultCallbacks>
+  <skipDefaultResolvers>${flyway.skipDefaultResolvers}</skipDefaultResolvers>
+  <skipExecutingMigrations>${flyway.skipExecutingMigrations}</skipExecutingMigrations>
+  <sqlMigrationPrefix>${flyway.sqlMigrationPrefix}</sqlMigrationPrefix>
+  <sqlMigrationSeparator>${flyway.sqlMigrationSeparator}</sqlMigrationSeparator>
+  <stream>${flyway.stream}</stream>
+  <table>${flyway.table}</table>
+  <tablespace>${flyway.tablespace}</tablespace>
+  <target>${flyway.target}</target>
+  <undoSqlMigrationPrefix>${flyway.undoSqlMigrationPrefix}</undoSqlMigrationPrefix>
+  <url>${flyway.url}</url>
+  <user>${flyway.user}</user>
+  <validateMigrationNaming>${flyway.validateMigrationNaming}</validateMigrationNaming>
+  <validateOnMigrate>${flyway.validateOnMigrate}</validateOnMigrate>
+  <workingDirectory>${flyway.workingDirectory}</workingDirectory>
+</configuration>
+[DEBUG] =======================================================================
+[DEBUG] Using mirror maven-default-http-blocker (http://0.0.0.0/) for vaadin-snapshots (http://oss.sonatype.org/content/repositories/vaadin-snapshots/).
+[DEBUG] Using mirror maven-default-http-blocker (http://0.0.0.0/) for vaadin-releases (http://oss.sonatype.org/content/repositories/vaadin-releases/).
+[DEBUG] Dependency collection stats {ConflictMarker.analyzeTime=2795700, ConflictMarker.markTime=749300, ConflictMarker.nodeCount=314, ConflictIdSorter.graphTime=1683600, ConflictIdSorter.topsortTime=1019500, ConflictIdSorter.conflictIdCount=118, ConflictIdSorter.conflictIdCycleCount=0, ConflictResolver.totalTime=22102600, ConflictResolver.conflictItemCount=244, DfDependencyCollector.collectTime=1167589500, DfDependencyCollector.transformTime=30775600}
+[DEBUG] com.skillsync:skillsync:jar:0.0.1-SNAPSHOT
+[DEBUG]    org.springframework.boot:spring-boot-starter-web:jar:3.5.4:compile
+[DEBUG]       org.springframework.boot:spring-boot-starter:jar:3.5.4:compile (version managed from 3.5.4)
+[DEBUG]          org.springframework.boot:spring-boot:jar:3.5.4:compile (version managed from 3.5.4)
+[DEBUG]          org.springframework.boot:spring-boot-autoconfigure:jar:3.5.4:compile (version managed from 3.5.4)
+[DEBUG]          org.springframework.boot:spring-boot-starter-logging:jar:3.5.4:compile (version managed from 3.5.4)
+[DEBUG]             ch.qos.logback:logback-classic:jar:1.5.18:compile (version managed from 1.5.18)
+[DEBUG]                ch.qos.logback:logback-core:jar:1.5.18:compile (version managed from 1.5.18)
+[DEBUG]             org.apache.logging.log4j:log4j-to-slf4j:jar:2.24.3:compile (version managed from 2.24.3)
+[DEBUG]                org.apache.logging.log4j:log4j-api:jar:2.24.3:compile (version managed from 2.24.3)
+[DEBUG]             org.slf4j:jul-to-slf4j:jar:2.0.17:compile (version managed from 2.0.17)
+[DEBUG]          jakarta.annotation:jakarta.annotation-api:jar:2.1.1:compile (version managed from 2.1.1)
+[DEBUG]       org.springframework.boot:spring-boot-starter-json:jar:3.5.4:compile (version managed from 3.5.4)
+[DEBUG]          com.fasterxml.jackson.datatype:jackson-datatype-jdk8:jar:2.19.2:compile (version managed from 2.19.2)
+[DEBUG]          com.fasterxml.jackson.datatype:jackson-datatype-jsr310:jar:2.19.2:compile (version managed from 2.19.2)
+[DEBUG]          com.fasterxml.jackson.module:jackson-module-parameter-names:jar:2.19.2:compile (version managed from 2.19.2)
+[DEBUG]       org.springframework.boot:spring-boot-starter-tomcat:jar:3.5.4:compile (version managed from 3.5.4)
+[DEBUG]          org.apache.tomcat.embed:tomcat-embed-core:jar:10.1.43:compile (version managed from 10.1.43)
+[DEBUG]          org.apache.tomcat.embed:tomcat-embed-websocket:jar:10.1.43:compile (version managed from 10.1.43)
+[DEBUG]       org.springframework:spring-web:jar:6.2.9:compile (version managed from 6.2.9)
+[DEBUG]          org.springframework:spring-beans:jar:6.2.9:compile (version managed from 6.2.9)
+[DEBUG]          io.micrometer:micrometer-observation:jar:1.15.2:compile (version managed from 1.14.9)
+[DEBUG]             io.micrometer:micrometer-commons:jar:1.15.2:compile (version managed from 1.15.2)
+[DEBUG]       org.springframework:spring-webmvc:jar:6.2.9:compile (version managed from 6.2.9)
+[DEBUG]          org.springframework:spring-context:jar:6.2.9:compile (version managed from 6.2.9)
+[DEBUG]          org.springframework:spring-expression:jar:6.2.9:compile (version managed from 6.2.9)
+[DEBUG]    org.springframework.boot:spring-boot-starter-data-jpa:jar:3.5.4:compile
+[DEBUG]       org.springframework.boot:spring-boot-starter-jdbc:jar:3.5.4:compile (version managed from 3.5.4)
+[DEBUG]          com.zaxxer:HikariCP:jar:6.3.1:compile (version managed from 6.3.1)
+[DEBUG]          org.springframework:spring-jdbc:jar:6.2.9:compile (version managed from 6.2.9)
+[DEBUG]       org.hibernate.orm:hibernate-core:jar:6.6.22.Final:compile (version managed from 6.6.22.Final)
+[DEBUG]          jakarta.persistence:jakarta.persistence-api:jar:3.1.0:compile (version managed from 3.1.0)
+[DEBUG]          jakarta.transaction:jakarta.transaction-api:jar:2.0.1:compile (version managed from 2.0.1)
+[DEBUG]          org.jboss.logging:jboss-logging:jar:3.6.1.Final:compile (version managed from 3.5.0.Final)
+[DEBUG]          org.hibernate.common:hibernate-commons-annotations:jar:7.0.3.Final:runtime
+[DEBUG]          io.smallrye:jandex:jar:3.2.0:runtime
+[DEBUG]          com.fasterxml:classmate:jar:1.7.0:compile (version managed from 1.5.1)
+[DEBUG]          net.bytebuddy:byte-buddy:jar:1.17.6:runtime (version managed from 1.15.11)
+[DEBUG]          org.glassfish.jaxb:jaxb-runtime:jar:4.0.5:runtime (version managed from 4.0.2)
+[DEBUG]             org.glassfish.jaxb:jaxb-core:jar:4.0.5:runtime (version managed from 4.0.5)
+[DEBUG]                org.eclipse.angus:angus-activation:jar:2.0.2:runtime (version managed from 2.0.2)
+[DEBUG]                org.glassfish.jaxb:txw2:jar:4.0.5:runtime (version managed from 4.0.5)
+[DEBUG]                com.sun.istack:istack-commons-runtime:jar:4.1.2:runtime (version managed from 4.1.2)
+[DEBUG]          jakarta.inject:jakarta.inject-api:jar:2.0.1:runtime (version managed from 2.0.1)
+[DEBUG]          org.antlr:antlr4-runtime:jar:4.13.0:compile
+[DEBUG]       org.springframework.data:spring-data-jpa:jar:3.5.2:compile (version managed from 3.5.2)
+[DEBUG]          org.springframework.data:spring-data-commons:jar:3.5.2:compile (version managed from 3.5.2)
+[DEBUG]          org.springframework:spring-orm:jar:6.2.9:compile (version managed from 6.2.9)
+[DEBUG]          org.springframework:spring-tx:jar:6.2.9:compile (version managed from 6.2.9)
+[DEBUG]          org.slf4j:slf4j-api:jar:2.0.17:compile (version managed from 2.0.2)
+[DEBUG]       org.springframework:spring-aspects:jar:6.2.9:compile (version managed from 6.2.9)
+[DEBUG]          org.aspectj:aspectjweaver:jar:1.9.24:compile (version managed from 1.9.22.1)
+[DEBUG]    org.springframework.boot:spring-boot-starter-validation:jar:3.5.4:compile
+[DEBUG]       org.apache.tomcat.embed:tomcat-embed-el:jar:10.1.43:compile (version managed from 10.1.43)
+[DEBUG]       org.hibernate.validator:hibernate-validator:jar:8.0.2.Final:compile (version managed from 8.0.2.Final)
+[DEBUG]          jakarta.validation:jakarta.validation-api:jar:3.0.2:compile (version managed from 3.0.2)
+[DEBUG]    org.springframework.boot:spring-boot-starter-security:jar:3.5.4:compile
+[DEBUG]       org.springframework:spring-aop:jar:6.2.9:compile (version managed from 6.2.9)
+[DEBUG]       org.springframework.security:spring-security-config:jar:6.5.2:compile (version managed from 6.5.2)
+[DEBUG]       org.springframework.security:spring-security-web:jar:6.5.2:compile (version managed from 6.5.2)
+[DEBUG]    org.springdoc:springdoc-openapi-starter-webmvc-ui:jar:2.8.4:compile
+[DEBUG]       org.springdoc:springdoc-openapi-starter-webmvc-api:jar:2.8.4:compile
+[DEBUG]          org.springdoc:springdoc-openapi-starter-common:jar:2.8.4:compile
+[DEBUG]             io.swagger.core.v3:swagger-core-jakarta:jar:2.2.28:compile
+[DEBUG]                org.apache.commons:commons-lang3:jar:3.17.0:compile (version managed from 3.17.0)
+[DEBUG]                io.swagger.core.v3:swagger-annotations-jakarta:jar:2.2.28:compile
+[DEBUG]                io.swagger.core.v3:swagger-models-jakarta:jar:2.2.28:compile
+[DEBUG]       org.webjars:swagger-ui:jar:5.18.2:compile
+[DEBUG]       org.webjars:webjars-locator-lite:jar:1.1.0:compile (version managed from 1.0.1)
+[DEBUG]          org.jspecify:jspecify:jar:1.0.0:compile (version managed from 1.0.0)
+[DEBUG]    com.fasterxml.jackson.dataformat:jackson-dataformat-yaml:jar:2.19.2:compile
+[DEBUG]       com.fasterxml.jackson.core:jackson-databind:jar:2.19.2:compile (version managed from 2.19.2)
+[DEBUG]          com.fasterxml.jackson.core:jackson-annotations:jar:2.19.2:compile (version managed from 2.19.2)
+[DEBUG]       org.yaml:snakeyaml:jar:2.4:compile (version managed from 2.4)
+[DEBUG]       com.fasterxml.jackson.core:jackson-core:jar:2.19.2:compile (version managed from 2.19.2)
+[DEBUG]    org.postgresql:postgresql:jar:42.7.7:runtime
+[DEBUG]       org.checkerframework:checker-qual:jar:3.49.3:runtime
+[DEBUG]    io.jsonwebtoken:jjwt-api:jar:0.11.5:compile
+[DEBUG]    io.jsonwebtoken:jjwt-impl:jar:0.11.5:runtime
+[DEBUG]    io.jsonwebtoken:jjwt-jackson:jar:0.11.5:runtime
+[DEBUG]    org.flywaydb:flyway-core:jar:10.11.0:compile
+[DEBUG]       com.fasterxml.jackson.dataformat:jackson-dataformat-toml:jar:2.19.2:compile (version managed from 2.15.2)
+[DEBUG]       com.google.code.gson:gson:jar:2.13.1:compile (version managed from 2.10.1)
+[DEBUG]          com.google.errorprone:error_prone_annotations:jar:2.38.0:compile
+[DEBUG]    org.flywaydb:flyway-database-postgresql:jar:10.11.0:compile
+[DEBUG]    org.projectlombok:lombok:jar:1.18.38:provided
+[DEBUG]    org.springframework.boot:spring-boot-starter-test:jar:3.5.4:test
+[DEBUG]       org.springframework.boot:spring-boot-test:jar:3.5.4:test (version managed from 3.5.4)
+[DEBUG]       org.springframework.boot:spring-boot-test-autoconfigure:jar:3.5.4:test (version managed from 3.5.4)
+[DEBUG]       com.jayway.jsonpath:json-path:jar:2.9.0:test (version managed from 2.9.0)
+[DEBUG]       jakarta.xml.bind:jakarta.xml.bind-api:jar:4.0.2:compile (version managed from 4.0.2)
+[DEBUG]          jakarta.activation:jakarta.activation-api:jar:2.1.3:compile (version managed from 2.1.3)
+[DEBUG]       net.minidev:json-smart:jar:2.5.2:test (version managed from 2.5.2)
+[DEBUG]          net.minidev:accessors-smart:jar:2.5.2:test
+[DEBUG]             org.ow2.asm:asm:jar:9.7.1:test
+[DEBUG]       org.assertj:assertj-core:jar:3.27.3:test (version managed from 3.27.3)
+[DEBUG]       org.awaitility:awaitility:jar:4.2.2:test (version managed from 4.2.2)
+[DEBUG]       org.hamcrest:hamcrest:jar:3.0:test (version managed from 3.0)
+[DEBUG]       org.junit.jupiter:junit-jupiter:jar:5.12.2:test (version managed from 5.12.2)
+[DEBUG]          org.junit.jupiter:junit-jupiter-api:jar:5.12.2:test (version managed from 5.12.2)
+[DEBUG]             org.opentest4j:opentest4j:jar:1.3.0:test
+[DEBUG]             org.junit.platform:junit-platform-commons:jar:1.12.2:test (version managed from 1.12.2)
+[DEBUG]             org.apiguardian:apiguardian-api:jar:1.1.2:test
+[DEBUG]          org.junit.jupiter:junit-jupiter-params:jar:5.12.2:test (version managed from 5.12.2)
+[DEBUG]          org.junit.jupiter:junit-jupiter-engine:jar:5.12.2:test (version managed from 5.12.2)
+[DEBUG]             org.junit.platform:junit-platform-engine:jar:1.12.2:test (version managed from 1.12.2)
+[DEBUG]       org.mockito:mockito-core:jar:5.17.0:test (version managed from 5.17.0)
+[DEBUG]          net.bytebuddy:byte-buddy-agent:jar:1.17.6:test (version managed from 1.15.11)
+[DEBUG]          org.objenesis:objenesis:jar:3.3:test
+[DEBUG]       org.mockito:mockito-junit-jupiter:jar:5.17.0:test (version managed from 5.17.0)
+[DEBUG]       org.skyscreamer:jsonassert:jar:1.5.3:test (version managed from 1.5.3)
+[DEBUG]          com.vaadin.external.google:android-json:jar:0.0.20131108.vaadin1:test
+[DEBUG]       org.springframework:spring-core:jar:6.2.9:compile (version managed from 6.2.9)
+[DEBUG]          org.springframework:spring-jcl:jar:6.2.9:compile (version managed from 6.2.9)
+[DEBUG]       org.springframework:spring-test:jar:6.2.9:test (version managed from 6.2.9)
+[DEBUG]       org.xmlunit:xmlunit-core:jar:2.10.3:test (version managed from 2.10.3)
+[DEBUG]    org.springframework.security:spring-security-test:jar:6.5.2:test
+[DEBUG]       org.springframework.security:spring-security-core:jar:6.5.2:compile (version managed from 6.5.2)
+[DEBUG]          org.springframework.security:spring-security-crypto:jar:6.5.2:compile (version managed from 6.5.2)
+[INFO] 
+[INFO] --- flyway:10.11.0:migrate (default-cli) @ skillsync ---
+[DEBUG] Dependency collection stats {ConflictMarker.analyzeTime=136800, ConflictMarker.markTime=61600, ConflictMarker.nodeCount=11, ConflictIdSorter.graphTime=67700, ConflictIdSorter.topsortTime=13900, ConflictIdSorter.conflictIdCount=9, ConflictIdSorter.conflictIdCycleCount=0, ConflictResolver.totalTime=266200, ConflictResolver.conflictItemCount=11, DfDependencyCollector.collectTime=104284700, DfDependencyCollector.transformTime=564300}
+[DEBUG] org.flywaydb:flyway-maven-plugin:jar:10.11.0
+[DEBUG]    org.flywaydb:flyway-core:jar:10.11.0:compile
+[DEBUG]       com.google.code.gson:gson:jar:2.10.1:compile (version managed from default)
+[DEBUG]    com.fasterxml.jackson.dataformat:jackson-dataformat-toml:jar:2.15.2:compile
+[DEBUG]       com.fasterxml.jackson.core:jackson-databind:jar:2.15.2:compile (version managed from default)
+[DEBUG]          com.fasterxml.jackson.core:jackson-annotations:jar:2.15.2:compile (version managed from default)
+[DEBUG]       com.fasterxml.jackson.core:jackson-core:jar:2.15.2:compile (version managed from default)
+[DEBUG]    org.apache.commons:commons-text:jar:1.10.0:compile
+[DEBUG]       org.apache.commons:commons-lang3:jar:3.12.0:compile
+[DEBUG] Created new class realm plugin>org.flywaydb:flyway-maven-plugin:10.11.0
+[DEBUG] Importing foreign packages into class realm plugin>org.flywaydb:flyway-maven-plugin:10.11.0
+[DEBUG]   Imported:  < maven.api
+[DEBUG] Populating class realm plugin>org.flywaydb:flyway-maven-plugin:10.11.0
+[DEBUG]   Included: org.flywaydb:flyway-maven-plugin:jar:10.11.0
+[DEBUG]   Included: org.flywaydb:flyway-core:jar:10.11.0
+[DEBUG]   Included: com.google.code.gson:gson:jar:2.10.1
+[DEBUG]   Included: com.fasterxml.jackson.dataformat:jackson-dataformat-toml:jar:2.15.2
+[DEBUG]   Included: com.fasterxml.jackson.core:jackson-databind:jar:2.15.2
+[DEBUG]   Included: com.fasterxml.jackson.core:jackson-annotations:jar:2.15.2
+[DEBUG]   Included: com.fasterxml.jackson.core:jackson-core:jar:2.15.2
+[DEBUG]   Included: org.apache.commons:commons-text:jar:1.10.0
+[DEBUG]   Included: org.apache.commons:commons-lang3:jar:3.12.0
+[DEBUG] Loading mojo org.flywaydb:flyway-maven-plugin:10.11.0:migrate from plugin realm ClassRealm[plugin>org.flywaydb:flyway-maven-plugin:10.11.0, parent: jdk.internal.loader.ClassLoaders$AppClassLoader@73d16e93]
+[DEBUG] Configuring mojo execution 'org.flywaydb:flyway-maven-plugin:10.11.0:migrate:default-cli' with basic configurator -->
+[DEBUG]   (f) configFiles = []
+[DEBUG]   (f) mavenProject = MavenProject: com.skillsync:skillsync:0.0.1-SNAPSHOT @ C:\Users\HP\IdeaProjects\skillsync\pom.xml
+[DEBUG]   (f) password = supritha
+[DEBUG]   (f) settings = org.apache.maven.execution.SettingsAdapter@65f651eb
+[DEBUG]   (f) url = jdbc:postgresql://localhost:5432/skillsync
+[DEBUG]   (f) user = postgres
+[DEBUG] -- end configuration --
+[DEBUG] Scanning for filesystem resources at 'C:\Users\HP\IdeaProjects\skillsync\src\main\resources\db\migration'
+[DEBUG] Scanning for resources in path: C:\Users\HP\IdeaProjects\skillsync\src\main\resources\db\migration (C:\Users\HP\IdeaProjects\skillsync\src\main\resources\db\migration)
+[DEBUG] Found filesystem resource: C:\Users\HP\IdeaProjects\skillsync\src\main\resources\db\migration\V1__init_auth_tables.sql
+[DEBUG] Found filesystem resource: C:\Users\HP\IdeaProjects\skillsync\src\main\resources\db\migration\V20250913__add_enabled_to_users.sql
+[DEBUG] Found filesystem resource: C:\Users\HP\IdeaProjects\skillsync\src\main\resources\db\migration\V2__create_core_tables.sql
+[DEBUG] Found filesystem resource: C:\Users\HP\IdeaProjects\skillsync\src\main\resources\db\migration\V4__seed_roles.sql
+[DEBUG] Found filesystem resource: C:\Users\HP\IdeaProjects\skillsync\src\main\resources\db\migration\V5__create_audit_log.sql
+[DEBUG] Found filesystem resource: C:\Users\HP\IdeaProjects\skillsync\src\main\resources\db\migration\V7__create_tokens_and_audit_log.sql
+[DEBUG] Unable to load config file: C:\Users\HP\flyway.conf
+[DEBUG] Unable to load config file: C:\Users\HP\IdeaProjects\skillsync\flyway.conf
+[DEBUG] Multiple databases found that handle url 'jdbc:postgresql://localhost:5432/skillsync': CockroachDB, PostgreSQL
+[DEBUG] Multiple databases found that handle url 'jdbc:postgresql://localhost:5432/skillsync': CockroachDB, PostgreSQL
+[DEBUG] Scanning for classpath resources at 'classpath:db/callback' ...
+[DEBUG] Determining location urls for classpath:db/callback using ClassLoader ClassRealm[plugin>org.flywaydb:flyway-maven-plugin:10.11.0, parent: jdk.internal.loader.ClassLoaders$AppClassLoader@73d16e93] ...
+[DEBUG] Unable to resolve location classpath:db/callback.
+[DEBUG] Validating V1__init_auth_tables.sql
+[DEBUG] Multiple databases found that handle url 'jdbc:postgresql://localhost:5432/skillsync': CockroachDB, PostgreSQL
+[DEBUG] Validating V20250913__add_enabled_to_users.sql
+[DEBUG] Multiple databases found that handle url 'jdbc:postgresql://localhost:5432/skillsync': CockroachDB, PostgreSQL
+[DEBUG] Validating V2__create_core_tables.sql
+[DEBUG] Multiple databases found that handle url 'jdbc:postgresql://localhost:5432/skillsync': CockroachDB, PostgreSQL
+[DEBUG] Validating V4__seed_roles.sql
+[DEBUG] Multiple databases found that handle url 'jdbc:postgresql://localhost:5432/skillsync': CockroachDB, PostgreSQL
+[DEBUG] Validating V5__create_audit_log.sql
+[DEBUG] Multiple databases found that handle url 'jdbc:postgresql://localhost:5432/skillsync': CockroachDB, PostgreSQL
+[DEBUG] Validating V7__create_tokens_and_audit_log.sql
+[DEBUG] Multiple databases found that handle url 'jdbc:postgresql://localhost:5432/skillsync': CockroachDB, PostgreSQL
+[INFO] Database: jdbc:postgresql://localhost:5432/skillsync (PostgreSQL 17.5)
+[DEBUG] Driver: PostgreSQL JDBC Driver 42.7.7
+[DEBUG] DDL Transactions Supported: true
+[DEBUG] Schemas: 
+[DEBUG] Default schema: null
+[WARNING] Flyway upgrade recommended: PostgreSQL 17.5 is newer than this version of Flyway and support has not been tested. The latest supported version of PostgreSQL is 16.
+[DEBUG] Scanning for SQL callbacks ...
+[DEBUG] Validating migrations ...
+[DEBUG] CherryPickConfigurationExtension not found
+[DEBUG] Filtering out resource: C:\Users\HP\IdeaProjects\skillsync\src\main\resources\db\migration\V1__init_auth_tables.sql (filename: V1__init_auth_tables.sql)
+[DEBUG] Filtering out resource: C:\Users\HP\IdeaProjects\skillsync\src\main\resources\db\migration\V20250913__add_enabled_to_users.sql (filename: V20250913__add_enabled_to_users.sql)
+[DEBUG] Filtering out resource: C:\Users\HP\IdeaProjects\skillsync\src\main\resources\db\migration\V2__create_core_tables.sql (filename: V2__create_core_tables.sql)
+[DEBUG] Filtering out resource: C:\Users\HP\IdeaProjects\skillsync\src\main\resources\db\migration\V4__seed_roles.sql (filename: V4__seed_roles.sql)
+[DEBUG] Filtering out resource: C:\Users\HP\IdeaProjects\skillsync\src\main\resources\db\migration\V5__create_audit_log.sql (filename: V5__create_audit_log.sql)
+[DEBUG] Filtering out resource: C:\Users\HP\IdeaProjects\skillsync\src\main\resources\db\migration\V7__create_tokens_and_audit_log.sql (filename: V7__create_tokens_and_audit_log.sql)
+[DEBUG] Filtering out resource: C:\Users\HP\IdeaProjects\skillsync\src\main\resources\db\migration\V1__init_auth_tables.sql (filename: V1__init_auth_tables.sql)
+[DEBUG] Filtering out resource: C:\Users\HP\IdeaProjects\skillsync\src\main\resources\db\migration\V20250913__add_enabled_to_users.sql (filename: V20250913__add_enabled_to_users.sql)
+[DEBUG] Filtering out resource: C:\Users\HP\IdeaProjects\skillsync\src\main\resources\db\migration\V2__create_core_tables.sql (filename: V2__create_core_tables.sql)
+[DEBUG] Filtering out resource: C:\Users\HP\IdeaProjects\skillsync\src\main\resources\db\migration\V4__seed_roles.sql (filename: V4__seed_roles.sql)
+[DEBUG] Filtering out resource: C:\Users\HP\IdeaProjects\skillsync\src\main\resources\db\migration\V5__create_audit_log.sql (filename: V5__create_audit_log.sql)
+[DEBUG] Filtering out resource: C:\Users\HP\IdeaProjects\skillsync\src\main\resources\db\migration\V7__create_tokens_and_audit_log.sql (filename: V7__create_tokens_and_audit_log.sql)
+[DEBUG] Memory usage: 52 of 88M
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD FAILURE
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  4.420 s
+[INFO] Finished at: 2025-09-17T19:15:34+05:30
+[INFO] ------------------------------------------------------------------------
+[ERROR] Failed to execute goal org.flywaydb:flyway-maven-plugin:10.11.0:migrate (default-cli) on project skillsync: org.flywaydb.core.api.exception.FlywayValidateException: Validate failed: Migrations have failed validation
+[ERROR] Migration checksum mismatch for migration version 7
+[ERROR] -> Applied to database : -29023336
+[ERROR] -> Resolved locally    : 1118085
+[ERROR] Either revert the changes to the migration, or run repair to update the schema history.
+[ERROR] Need more flexibility with validation rules? Learn more: https://rd.gt/3AbJUZE
+[ERROR] -> [Help 1]
+org.apache.maven.lifecycle.LifecycleExecutionException: Failed to execute goal org.flywaydb:flyway-maven-plugin:10.11.0:migrate (default-cli) on project skillsync: org.flywaydb.core.api.exception.FlywayValidateException: Validate failed: Migrations have failed validation
+Migration checksum mismatch for migration version 7
+-> Applied to database : -29023336
+-> Resolved locally    : 1118085
+Either revert the changes to the migration, or run repair to update the schema history.
+Need more flexibility with validation rules? Learn more: https://rd.gt/3AbJUZE
+    at org.apache.maven.lifecycle.internal.MojoExecutor.doExecute2 (MojoExecutor.java:333)
+    at org.apache.maven.lifecycle.internal.MojoExecutor.doExecute (MojoExecutor.java:316)
+    at org.apache.maven.lifecycle.internal.MojoExecutor.execute (MojoExecutor.java:212)
+    at org.apache.maven.lifecycle.internal.MojoExecutor.execute (MojoExecutor.java:174)
+    at org.apache.maven.lifecycle.internal.MojoExecutor.access$000 (MojoExecutor.java:75)
+    at org.apache.maven.lifecycle.internal.MojoExecutor$1.run (MojoExecutor.java:162)
+    at org.apache.maven.plugin.DefaultMojosExecutionStrategy.execute (DefaultMojosExecutionStrategy.java:39)
+    at org.apache.maven.lifecycle.internal.MojoExecutor.execute (MojoExecutor.java:159)
+    at org.apache.maven.lifecycle.internal.LifecycleModuleBuilder.buildProject (LifecycleModuleBuilder.java:105)
+    at org.apache.maven.lifecycle.internal.LifecycleModuleBuilder.buildProject (LifecycleModuleBuilder.java:73)
+    at org.apache.maven.lifecycle.internal.builder.singlethreaded.SingleThreadedBuilder.build (SingleThreadedBuilder.java:53)
+    at org.apache.maven.lifecycle.internal.LifecycleStarter.execute (LifecycleStarter.java:118)
+    at org.apache.maven.DefaultMaven.doExecute (DefaultMaven.java:261)
+    at org.apache.maven.DefaultMaven.doExecute (DefaultMaven.java:173)
+    at org.apache.maven.DefaultMaven.execute (DefaultMaven.java:101)
+    at org.apache.maven.cli.MavenCli.execute (MavenCli.java:906)
+    at org.apache.maven.cli.MavenCli.doMain (MavenCli.java:283)
+    at org.apache.maven.cli.MavenCli.main (MavenCli.java:206)
+    at jdk.internal.reflect.NativeMethodAccessorImpl.invoke0 (Native Method)
+    at jdk.internal.reflect.NativeMethodAccessorImpl.invoke (NativeMethodAccessorImpl.java:77)
+    at jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke (DelegatingMethodAccessorImpl.java:43)
+    at java.lang.reflect.Method.invoke (Method.java:568)
+    at org.codehaus.plexus.classworlds.launcher.Launcher.launchEnhanced (Launcher.java:255)
+    at org.codehaus.plexus.classworlds.launcher.Launcher.launch (Launcher.java:201)
+    at org.codehaus.plexus.classworlds.launcher.Launcher.mainWithExitCode (Launcher.java:361)
+    at org.codehaus.plexus.classworlds.launcher.Launcher.main (Launcher.java:314)
+Caused by: org.apache.maven.plugin.MojoExecutionException: org.flywaydb.core.api.exception.FlywayValidateException: Validate failed: Migrations have failed validation
+Migration checksum mismatch for migration version 7
+-> Applied to database : -29023336
+-> Resolved locally    : 1118085
+Either revert the changes to the migration, or run repair to update the schema history.
+Need more flexibility with validation rules? Learn more: https://rd.gt/3AbJUZE
+    at org.flywaydb.maven.AbstractFlywayMojo.execute (AbstractFlywayMojo.java:835)
+    at org.apache.maven.plugin.DefaultBuildPluginManager.executeMojo (DefaultBuildPluginManager.java:126)
+    at org.apache.maven.lifecycle.internal.MojoExecutor.doExecute2 (MojoExecutor.java:328)
+    at org.apache.maven.lifecycle.internal.MojoExecutor.doExecute (MojoExecutor.java:316)
+    at org.apache.maven.lifecycle.internal.MojoExecutor.execute (MojoExecutor.java:212)
+    at org.apache.maven.lifecycle.internal.MojoExecutor.execute (MojoExecutor.java:174)
+    at org.apache.maven.lifecycle.internal.MojoExecutor.access$000 (MojoExecutor.java:75)
+    at org.apache.maven.lifecycle.internal.MojoExecutor$1.run (MojoExecutor.java:162)
+    at org.apache.maven.plugin.DefaultMojosExecutionStrategy.execute (DefaultMojosExecutionStrategy.java:39)
+    at org.apache.maven.lifecycle.internal.MojoExecutor.execute (MojoExecutor.java:159)
+    at org.apache.maven.lifecycle.internal.LifecycleModuleBuilder.buildProject (LifecycleModuleBuilder.java:105)
+    at org.apache.maven.lifecycle.internal.LifecycleModuleBuilder.buildProject (LifecycleModuleBuilder.java:73)
+    at org.apache.maven.lifecycle.internal.builder.singlethreaded.SingleThreadedBuilder.build (SingleThreadedBuilder.java:53)
+    at org.apache.maven.lifecycle.internal.LifecycleStarter.execute (LifecycleStarter.java:118)
+    at org.apache.maven.DefaultMaven.doExecute (DefaultMaven.java:261)
+    at org.apache.maven.DefaultMaven.doExecute (DefaultMaven.java:173)
+    at org.apache.maven.DefaultMaven.execute (DefaultMaven.java:101)
+    at org.apache.maven.cli.MavenCli.execute (MavenCli.java:906)
+    at org.apache.maven.cli.MavenCli.doMain (MavenCli.java:283)
+    at org.apache.maven.cli.MavenCli.main (MavenCli.java:206)
+    at jdk.internal.reflect.NativeMethodAccessorImpl.invoke0 (Native Method)
+    at jdk.internal.reflect.NativeMethodAccessorImpl.invoke (NativeMethodAccessorImpl.java:77)
+    at jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke (DelegatingMethodAccessorImpl.java:43)
+    at java.lang.reflect.Method.invoke (Method.java:568)
+    at org.codehaus.plexus.classworlds.launcher.Launcher.launchEnhanced (Launcher.java:255)
+    at org.codehaus.plexus.classworlds.launcher.Launcher.launch (Launcher.java:201)
+    at org.codehaus.plexus.classworlds.launcher.Launcher.mainWithExitCode (Launcher.java:361)
+    at org.codehaus.plexus.classworlds.launcher.Launcher.main (Launcher.java:314)
+Caused by: org.flywaydb.core.api.exception.FlywayValidateException: Validate failed: Migrations have failed validation
+Migration checksum mismatch for migration version 7
+-> Applied to database : -29023336
+-> Resolved locally    : 1118085
+Either revert the changes to the migration, or run repair to update the schema history.
+Need more flexibility with validation rules? Learn more: https://rd.gt/3AbJUZE
+    at org.flywaydb.core.Flyway.lambda$migrate$0 (Flyway.java:160)
+    at org.flywaydb.core.FlywayExecutor.execute (FlywayExecutor.java:205)
+    at org.flywaydb.core.Flyway.migrate (Flyway.java:147)
+    at org.flywaydb.maven.MigrateMojo.doExecute (MigrateMojo.java:35)
+    at org.flywaydb.maven.AbstractFlywayMojo.execute (AbstractFlywayMojo.java:833)
+    at org.apache.maven.plugin.DefaultBuildPluginManager.executeMojo (DefaultBuildPluginManager.java:126)
+    at org.apache.maven.lifecycle.internal.MojoExecutor.doExecute2 (MojoExecutor.java:328)
+    at org.apache.maven.lifecycle.internal.MojoExecutor.doExecute (MojoExecutor.java:316)
+    at org.apache.maven.lifecycle.internal.MojoExecutor.execute (MojoExecutor.java:212)
+    at org.apache.maven.lifecycle.internal.MojoExecutor.execute (MojoExecutor.java:174)
+    at org.apache.maven.lifecycle.internal.MojoExecutor.access$000 (MojoExecutor.java:75)
+    at org.apache.maven.lifecycle.internal.MojoExecutor$1.run (MojoExecutor.java:162)
+    at org.apache.maven.plugin.DefaultMojosExecutionStrategy.execute (DefaultMojosExecutionStrategy.java:39)
+    at org.apache.maven.lifecycle.internal.MojoExecutor.execute (MojoExecutor.java:159)
+    at org.apache.maven.lifecycle.internal.LifecycleModuleBuilder.buildProject (LifecycleModuleBuilder.java:105)
+    at org.apache.maven.lifecycle.internal.LifecycleModuleBuilder.buildProject (LifecycleModuleBuilder.java:73)
+    at org.apache.maven.lifecycle.internal.builder.singlethreaded.SingleThreadedBuilder.build (SingleThreadedBuilder.java:53)
+    at org.apache.maven.lifecycle.internal.LifecycleStarter.execute (LifecycleStarter.java:118)
+    at org.apache.maven.DefaultMaven.doExecute (DefaultMaven.java:261)
+    at org.apache.maven.DefaultMaven.doExecute (DefaultMaven.java:173)
+    at org.apache.maven.DefaultMaven.execute (DefaultMaven.java:101)
+    at org.apache.maven.cli.MavenCli.execute (MavenCli.java:906)
+    at org.apache.maven.cli.MavenCli.doMain (MavenCli.java:283)
+    at org.apache.maven.cli.MavenCli.main (MavenCli.java:206)
+    at jdk.internal.reflect.NativeMethodAccessorImpl.invoke0 (Native Method)
+    at jdk.internal.reflect.NativeMethodAccessorImpl.invoke (NativeMethodAccessorImpl.java:77)
+    at jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke (DelegatingMethodAccessorImpl.java:43)
+    at java.lang.reflect.Method.invoke (Method.java:568)
+    at org.codehaus.plexus.classworlds.launcher.Launcher.launchEnhanced (Launcher.java:255)
+    at org.codehaus.plexus.classworlds.launcher.Launcher.launch (Launcher.java:201)
+    at org.codehaus.plexus.classworlds.launcher.Launcher.mainWithExitCode (Launcher.java:361)
+    at org.codehaus.plexus.classworlds.launcher.Launcher.main (Launcher.java:314)
+[ERROR] 
+[ERROR] 
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoExecutionException
+[DEBUG] Shutting down adapter factory; available factories [file-lock, rwlock-local, semaphore-local, noop]; available name mappers [discriminating, file-gav, file-hgav, file-static, gav, static]
+[DEBUG] Shutting down 'file-lock' factory
+[DEBUG] Shutting down 'rwlock-local' factory
+[DEBUG] Shutting down 'semaphore-local' factory
+[DEBUG] Shutting down 'noop' factory

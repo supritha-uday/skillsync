@@ -1,0 +1,7 @@
+
+-- use 'status' column (not 'state') and include created_at/updated_at/version
+INSERT INTO progress (id, created_at, updated_at, version, user_id, activity_id, status)
+VALUES (1, now(), now(), 0, 1, 1, 'STARTED');
+
+INSERT INTO users (created_at, email, enabled, name, password, updated_at, version)
+VALUES (now(), 'alice@example.com', true, 'Alice', 'password123', now(), 0);

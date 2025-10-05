@@ -1,0 +1,108 @@
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] ----------------------< com.skillsync:skillsync >-----------------------
+[INFO] Building skillsync 0.0.1-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] >>> spring-boot-maven-plugin:3.5.4:run (default-cli) > test-compile @ skillsync >>>
+[INFO] 
+[INFO] --- maven-resources-plugin:3.3.1:resources (default-resources) @ skillsync ---
+[INFO] Copying 1 resource from src\main\resources to target\classes
+[INFO] Copying 4 resources from src\main\resources to target\classes
+[INFO] 
+[INFO] --- maven-compiler-plugin:3.11.0:compile (default-compile) @ skillsync ---
+[INFO] Nothing to compile - all classes are up to date
+[INFO] 
+[INFO] --- maven-resources-plugin:3.3.1:testResources (default-testResources) @ skillsync ---
+[INFO] Copying 1 resource from src\test\resources to target\test-classes
+[INFO] 
+[INFO] --- maven-compiler-plugin:3.11.0:testCompile (default-testCompile) @ skillsync ---
+[INFO] Nothing to compile - all classes are up to date
+[INFO] 
+[INFO] <<< spring-boot-maven-plugin:3.5.4:run (default-cli) < test-compile @ skillsync <<<
+[INFO] 
+[INFO] 
+[INFO] --- spring-boot-maven-plugin:3.5.4:run (default-cli) @ skillsync ---
+[INFO] Attaching agents: []
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v3.5.4)
+
+2025-09-16T11:58:45.599+05:30  INFO 11572 --- [           main] com.skillsync.SkillsyncApplication       : Starting SkillsyncApplication using Java 17.0.12 with PID 11572 (C:\Users\HP\IdeaProjects\skillsync\target\classes started by Supritha in C:\Users\HP\IdeaProjects\skillsync)
+2025-09-16T11:58:45.604+05:30  INFO 11572 --- [           main] com.skillsync.SkillsyncApplication       : No active profile set, falling back to 1 default profile: "default"
+2025-09-16T11:58:46.793+05:30  INFO 11572 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-09-16T11:58:46.889+05:30  INFO 11572 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 83 ms. Found 8 JPA repository interfaces.
+2025-09-16T11:58:47.871+05:30  INFO 11572 --- [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8081 (http)
+2025-09-16T11:58:47.899+05:30  INFO 11572 --- [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-09-16T11:58:47.900+05:30  INFO 11572 --- [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.43]
+2025-09-16T11:58:48.048+05:30  INFO 11572 --- [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-09-16T11:58:48.050+05:30  INFO 11572 --- [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 2373 ms
+2025-09-16T11:58:48.563+05:30  INFO 11572 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2025-09-16T11:58:48.899+05:30  INFO 11572 --- [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@28b458e6
+2025-09-16T11:58:48.902+05:30  INFO 11572 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2025-09-16T11:58:48.973+05:30  INFO 11572 --- [           main] org.flywaydb.core.FlywayExecutor         : Database: jdbc:postgresql://localhost:5432/skillsync (PostgreSQL 17.5)
+2025-09-16T11:58:48.991+05:30  WARN 11572 --- [           main] o.f.c.internal.database.base.Database    : Flyway upgrade recommended: PostgreSQL 17.5 is newer than this version of Flyway and support has not been tested. The latest supported version of PostgreSQL is 16.
+2025-09-16T11:58:49.074+05:30  INFO 11572 --- [           main] o.f.core.internal.command.DbValidate     : Successfully validated 5 migrations (execution time 00:00.058s)
+2025-09-16T11:58:49.103+05:30  INFO 11572 --- [           main] o.f.core.internal.command.DbMigrate      : Current version of schema "public": 20250913
+2025-09-16T11:58:49.107+05:30  INFO 11572 --- [           main] o.f.core.internal.command.DbMigrate      : Schema "public" is up to date. No migration necessary.
+2025-09-16T11:58:49.304+05:30  INFO 11572 --- [           main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-09-16T11:58:49.428+05:30  INFO 11572 --- [           main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.22.Final
+2025-09-16T11:58:49.544+05:30  INFO 11572 --- [           main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2025-09-16T11:58:50.301+05:30  INFO 11572 --- [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-09-16T11:58:50.465+05:30  WARN 11572 --- [           main] org.hibernate.orm.deprecation            : HHH90000025: PostgreSQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-09-16T11:58:50.494+05:30  INFO 11572 --- [           main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 17.5
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-09-16T11:58:52.970+05:30  INFO 11572 --- [           main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-09-16T11:58:52.976+05:30  INFO 11572 --- [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-09-16T11:58:54.058+05:30  INFO 11572 --- [           main] o.s.d.j.r.query.QueryEnhancerFactory     : Hibernate is in classpath; If applicable, HQL parser will be used.
+2025-09-16T11:58:56.519+05:30  WARN 11572 --- [           main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-09-16T11:58:56.618+05:30  INFO 11572 --- [           main] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name customUserDetailsService
+2025-09-16T11:58:58.182+05:30  INFO 11572 --- [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8081 (http) with context path '/'
+2025-09-16T11:58:58.215+05:30  INFO 11572 --- [           main] com.skillsync.SkillsyncApplication       : Started SkillsyncApplication in 13.211 seconds (process running for 13.799)
+Hibernate: 
+    delete 
+    from
+        refresh_tokens rt1_0 
+    where
+        rt1_0.expiry_date<?
+Hibernate: 
+    delete 
+    from
+        password_reset_tokens prt1_0 
+    where
+        prt1_0.expires_at<? 
+        or prt1_0.used=true
+Hibernate: 
+    delete 
+    from
+        email_verification_tokens evt1_0 
+    where
+        evt1_0.expires_at<? 
+        or evt1_0.used=true
+2025-09-16T11:58:58.370+05:30  INFO 11572 --- [   scheduling-1] c.s.scheduling.TokenCleanupScheduler     : Token cleanup @ 2025-09-16T06:28:58.241552200Z -> refresh: 0 | reset: 0 | verify: 0
+2025-09-16T12:07:27.575+05:30  INFO 11572 --- [ionShutdownHook] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2025-09-16T12:07:28.032+05:30  INFO 11572 --- [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+2025-09-16T12:07:28.042+05:30  INFO 11572 --- [ionShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-09-16T12:07:28.050+05:30  INFO 11572 --- [ionShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2025-09-16T12:07:28.059+05:30  INFO 11572 --- [ionShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  08:46 min
+[INFO] Finished at: 2025-09-16T12:07:28+05:30
+[INFO] ------------------------------------------------------------------------
+Terminate batch job (Y/N)? 
+^CTerminate batch job (Y/N)? 
