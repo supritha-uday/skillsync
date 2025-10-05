@@ -7,8 +7,6 @@ import java.time.Duration;
 
 /**
  * Simple, null-safe mapper between Progress and ProgressDTO.
- * This uses only getters that are commonly present on Progress entity.
- * Adjust property names if your entity differs.
  */
 public final class ProgressMapper {
 
@@ -21,8 +19,14 @@ public final class ProgressMapper {
 
         dto.setId(p.getId());
 
-        if (p.getUser() != null) dto.setUserId(p.getUser().getId());
-        if (p.getActivity() != null) dto.setActivityId(p.getActivity().getId());
+        if (p.getUser() != null) {
+            dto.setUserId(p.getUser().getId());
+            dto.setUserName(p.getUser().getName());
+        }
+        if (p.getActivity() != null) {
+            dto.setActivityId(p.getActivity().getId());
+            dto.setActivityTitle(p.getActivity().getTitle());
+        }
 
         dto.setRemarks(p.getRemarks());
         dto.setScore(p.getScore());
@@ -31,12 +35,12 @@ public final class ProgressMapper {
         dto.setStartedAt(p.getStartedAt());
         dto.setCompletedAt(p.getCompletedAt());
         dto.setUpdatedAt(p.getUpdatedAt());
+        dto.setDurationMinutes(p.getDurationMinutes());
 
-        // scheduledAt on DTO is LocalDate (date part), while entity may store LocalDate or LocalDateTime
+        // scheduledAt on DTO is LocalDate: prefer entity value, fallback to activity.scheduledAt (if LocalDateTime -> convert)
         if (p.getScheduledAt() != null) {
             dto.setScheduledAt(p.getScheduledAt());
         } else if (p.getActivity() != null && p.getActivity().getScheduledAt() != null) {
-            // if activity scheduledAt is LocalDateTime, convert to LocalDate
             try {
                 dto.setScheduledAt(p.getActivity().getScheduledAt().toLocalDate());
             } catch (Exception ignored) { }
@@ -47,6 +51,9 @@ public final class ProgressMapper {
             if (p.getStartedAt() != null && p.getCompletedAt() != null) {
                 long mins = Duration.between(p.getStartedAt(), p.getCompletedAt()).toMinutes();
                 dto.setDurationMinutes((int) mins);
+                long hrs = mins / 60;
+                long rem = mins % 60;
+                dto.setDuration(hrs > 0 ? (hrs + "h " + rem + "m") : (rem + "m"));
             }
         } catch (Exception ignored) { }
 
@@ -64,7 +71,12 @@ public final class ProgressMapper {
         p.setStartedAt(dto.getStartedAt());
         p.setCompletedAt(dto.getCompletedAt());
         p.setUpdatedAt(dto.getUpdatedAt());
-        // NOTE: we don't set user/activity here because mapping those requires repositories
+        p.setDurationMinutes(dto.getDurationMinutes());
+
+        // scheduledAt in DTO is LocalDate
+        if (dto.getScheduledAt() != null) p.setScheduledAt(dto.getScheduledAt());
+
+        // NOTE: we don't populate user/activity here because mapping them requires repository lookups
         return p;
     }
 }

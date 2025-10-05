@@ -7,9 +7,8 @@ import java.util.Objects;
 
 /**
  * Progress entity aligned with ProgressDTO / ProgressRepository / ProgressService.
- * - scheduledAt is LocalDate (date-only) as used by repository/DTO
- * - startedAt / completedAt are LocalDateTime (time-aware)
- * - createdAt / updatedAt for auditing
+ * scheduledAt = LocalDate (date-only)
+ * startedAt/completedAt = LocalDateTime
  */
 @Entity
 @Table(name = "progress")
@@ -19,12 +18,10 @@ public class Progress {
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id;
 
-    // owner user
     @ManyToOne(fetch = FetchType.LAZY, optional = false)
     @JoinColumn(name = "user_id", nullable = false, foreignKey = @ForeignKey(name = "fk_progress_user"))
     private User user;
 
-    // related activity
     @ManyToOne(fetch = FetchType.LAZY, optional = false)
     @JoinColumn(name = "activity_id", nullable = false, foreignKey = @ForeignKey(name = "fk_progress_activity"))
     private Activity activity;
@@ -42,31 +39,25 @@ public class Progress {
     @Column(name = "percent")
     private Integer percent;
 
-    // Date-only scheduled date (repository/DTO expect LocalDate)
     @Column(name = "scheduled_at")
     private LocalDate scheduledAt;
 
-    // Timestamps
     @Column(name = "started_at")
     private LocalDateTime startedAt;
 
     @Column(name = "completed_at")
     private LocalDateTime completedAt;
 
-    // Duration in minutes (optional)
     @Column(name = "duration_minutes")
     private Integer durationMinutes;
 
-    // Audit fields
     @Column(name = "created_at", nullable = false, updatable = false)
     private LocalDateTime createdAt;
 
     @Column(name = "updated_at")
     private LocalDateTime updatedAt;
 
-    public Progress() {
-        // default
-    }
+    public Progress() {}
 
     @PrePersist
     protected void onCreate() {
@@ -81,7 +72,7 @@ public class Progress {
         updatedAt = LocalDateTime.now();
     }
 
-    // --- getters / setters ---
+    // getters / setters
 
     public Long getId() { return id; }
     public void setId(Long id) { this.id = id; }
@@ -122,7 +113,6 @@ public class Progress {
     public LocalDateTime getUpdatedAt() { return updatedAt; }
     public void setUpdatedAt(LocalDateTime updatedAt) { this.updatedAt = updatedAt; }
 
-    // equals/hashCode using id only (suitable for JPA entities)
     @Override
     public boolean equals(Object o) {
         if (this == o) return true;
